@@ -40,6 +40,7 @@ faqs:
     a: "Yes. Mixed containers are common for wholesalers in Onitsha and Ogidi: one 40HQ might carry hinges, cam sets, handles, door locks and sliding tracks. Each model is packed separately and marked with your shipping mark."
   - q: "Can you make fittings in my own brand?"
     a: "Yes. Custom logo stamping on handles, branded inner boxes and cartons are available from 5,000 pcs per model. We can also match an existing sample you send by courier."
+tldr: "Furniture fittings run $0.20-$5.00 per piece FOB Yiwu: cam connectors, dowels, shelf supports and handles. MOQ 500 pieces per model."
 ---
 
 ## Furniture Fittings Wholesale from China to Nigeria

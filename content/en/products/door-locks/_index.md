@@ -53,6 +53,7 @@ products:
     material: "Iron Plate + Aluminum Handle"
     finish: "AB Antique Bronze"
 seotitle: "Door Lock Price in Nigeria 2026: $2.50/pc"
+tldr: "Door locks from Yiwu run $2.50-$5.00 per piece for iron plate mortise locks and $10-$30 for complete sets with cylinder and keys. MOQ 1000 sets per model (20 sets per carton), 15-25 days production, 25-35 days sea freight to Lagos."
 ---
 
 ## Door lock price in Nigeria — quick overview

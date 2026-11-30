@@ -38,6 +38,7 @@ faqs:
     a: "Yes — steel conduit is on the SONCAP product list. The certificate is arranged through an accredited inspection body, and the paperwork is supported at no extra fee."
   - q: "What is the MOQ and lead time?"
     a: "One bundle per size for trial, full container loads for export pricing; 15-25 days production, 25-35 days to Lagos."
+tldr: "Iron casing pipes run $0.30-$3.00 per metre FOB Yiwu, with 16mm at $0.80-$1.80/m and 25mm at $1.20-$3.00/m. MOQ one bundle (20 pieces)."
 ---
 ## Why Choose Our Iron Casing Pipes for Your Nigerian Building Projects?
 

@@ -42,6 +42,7 @@ faqs:
     answer: "Our stainless and plated hinges are salt-spray tested, and SS304 options give the longest life in Nigeria's coastal climate. Test reports are available on request."
   - question: "What documentation do you provide for Nigerian imports?"
     answer: "We support SONCAP, Form M and PAAR at no extra paperwork fee, and issue the commercial invoice, packing list and bill of lading. Payment is 30% T/T deposit with 70% before shipment."
+tldr: "Door hinges run $0.35-$2.50 per piece FOB Yiwu: galvanised butt $0.35-$0.80, SS304 $0.50-$1.80, brass up to $2.50. MOQ 100 pieces per model. Coastal cities need SS304."
 ---
 
 ## Door Hinge Price in Nigeria (2026)

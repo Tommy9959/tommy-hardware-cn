@@ -1,6 +1,6 @@
 {{- /* 栏目页 FAQPage：/nigeria/、/africa/ 等 section 的 faqs 输出结构化数据。
        单页（产品/博客/静态页）的 FAQPage 由 seo.html 或 product-faq-schema.html 负责。 */ -}}
-{{- if and .IsSection .Params.faqs -}}
+{{- if and .Params.faqs (or .IsSection (eq .Type "price-index")) -}}
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",

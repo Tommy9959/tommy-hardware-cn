@@ -40,6 +40,7 @@ faqs:
     a: "Solid steel with powder coating for durability, beech wood if the buyer wants a classic look but must be kiln-dried and lacquered, and plastic only for budget furniture. Avoid bright chrome plating on outdoor or balcony furniture."
   - q: "What is the MOQ and lead time?"
     a: "500 pcs per model, mixed models accepted. Production takes 15-20 days after deposit, and sea freight to Lagos is about 30-45 days."
+tldr: "Sofa legs run $2.00-$6.00 per piece FOB Yiwu in wood, metal and plastic, 100mm to 200mm. MOQ 500 pieces per model."
 ---
 
 ## Sofa Legs Wholesale from China to Nigeria

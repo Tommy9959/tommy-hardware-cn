@@ -40,6 +40,7 @@ faqs:
     a: "500 metres per model, mixed lengths and models allowed in one container. Soft-close slides have a 500-pair MOQ because the damper is assembled per pair."
   - q: "Do you support SONCAP for these products?"
     a: "Yes. We prepare Form M, SONCAP and PAAR documentation for sliding hardware, and we can ship under HS 8302.4200 or 8302.3000 depending on the item."
+tldr: "Drawer slides and sliding tracks run $5.00-$12.00 per piece FOB Yiwu, with weight rating rather than length driving the price. MOQ 100 pieces per model."
 ---
 
 ## Sliding Tracks Wholesale from China to Nigeria

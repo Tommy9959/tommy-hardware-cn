@@ -38,6 +38,7 @@ faqs:
     a: "50 pieces per model, 15-25 days production after deposit, 25-35 days sea freight to Lagos."
   - q: "Do you supply handles for sliding doors?"
     a: "Yes — DH-004 is a zinc-alloy flush pull designed for sliding and cavity doors, where a lever handle cannot be mounted."
+tldr: "Door handles run $1.00-$6.00 per piece FOB Yiwu: aluminium $1.00-$2.50, SS304 levers $1.50-$3.00, solid brass $2.50-$5.00, commercial heavy-duty $3.00-$6.00. MOQ 50 pieces per model."
 ---
 
 ### Door Handle Price & Types

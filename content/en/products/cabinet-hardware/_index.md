@@ -40,6 +40,7 @@ faqs:
     a: "Yes, each piece is packed with M4 machine screws for 16-18 mm board and break-off screws for thicker doors. Tell us your board thickness and we pack the correct screw length."
   - q: "Can you match a sample or a catalogue photo?"
     a: "Yes. Send a photo or courier a sample and we will confirm the closest existing mould, or quote a new mould if volume justifies it."
+tldr: "Cabinet hardware runs $0.80-$3.50 per piece FOB Yiwu — 35mm cup hinges, ball-bearing slides and knobs or pulls. MOQ 100 pieces per model."
 ---
 
 ## Cabinet Hardware Wholesale from China to Nigeria

@@ -40,6 +40,7 @@ faqs:
     a: "Yes. The acrylic polymer coating is used for roof decks, parapets, bathrooms and water tanks after surface preparation. Two coats are standard, with reinforcing mesh at cracks."
   - q: "What is the MOQ?"
     a: "500 units per model for dry goods and bags, 500 m² for PVC ceiling panels. A 20GP container can combine three to four models."
+tldr: "Building materials run $1.50-$8.00 per unit FOB Yiwu: tile adhesive, waterproof coating, wallpaper and PVC ceiling panels. MOQ 500 units."
 ---
 
 ## Building Materials Wholesale from China to Nigeria

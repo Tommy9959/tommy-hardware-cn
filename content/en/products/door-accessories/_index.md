@@ -44,6 +44,7 @@ faqs:
     a: "Stainless steel slide bolts are the safe option for coastal cities. Chrome plated zinc alloy chains are fine indoors; specify stainless if the door faces outside."
   - q: "Can I mix door accessories with locks and hinges?"
     a: "Yes. One container can combine locks, hinges, handles, closers and accessories. Each model is packed and marked separately with your shipping mark."
+tldr: "Door accessories run $0.30-$12.00 per piece FOB Yiwu: closers $5.00-$12.00, stoppers and viewers at the low end. MOQ 500 pieces per model."
 ---
 
 ## Door Accessories Wholesale from China to Nigeria
