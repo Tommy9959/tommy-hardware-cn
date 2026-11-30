@@ -44,7 +44,7 @@ faqs:
 
 ### Q: What's your quality standard?
 **A:** Our quality standards include:
-- ✅ ISO 9001:2015 partner factories (certificates shared on request)
+- ✅ ISO 9001:2015 factories (certificates shared on request)
 - ✅ SGS / CE test reports available on request
 - ✅ Pre-shipment inspection with photos of every batch
 - ✅ Third-party inspection by your nominated agent

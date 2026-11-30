@@ -541,7 +541,7 @@ TOTAL DUTIES:       $8,275
 
 **✅ Payment Security**
 - Verified supplier (Nigeria market since 2016)
-- ISO 9001 certified partner factories
+- ISO 9001 certified factories
 - Bank account in company name only
 - T/T with B/L copy terms for first orders
 

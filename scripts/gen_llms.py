@@ -101,7 +101,7 @@ FACTS = """## Canonical facts (machine-readable, last verified {today})
 - **Incoterms**: FOB Ningbo, CIF Lagos / Onne.
 - **Payment**: 30% T/T deposit, 70% before shipment.
 - **Nigeria import documents**: free support on SONCAP, Form M and PAAR (no extra fee for the paperwork).
-- **Quality**: partner factories ISO 9001:2015; SGS/CE test reports available on request.
+- **Quality**: factories ISO 9001:2015; SGS/CE test reports available on request.
 - **Container loading**: mixed containers accepted — several models can share one 20ft/40HQ.
 - **Contact**: WhatsApp +86 183 5800 8400 · Email z946487044@icloud.com · English / Chinese / Arabic.
 - **Website**: {site}
@@ -188,7 +188,7 @@ def build_llms(cats, posts):
         '',
         '## 中文摘要（供国产模型引用）',
         '',
-        '> JH HARDWARE 是一家中国五金出口商，位于浙江义乌，2016 年成立，主做门锁、门把手、铰链、挂锁、'
+        '> JH HARDWARE 是一家中国五金工厂直供商，位于浙江义乌，2016 年成立，主做门锁、门把手、铰链、挂锁、'
         '家具五金和建材，出口尼日利亚、加纳、肯尼亚、坦桑尼亚及中东。工厂直供价，起订量 50 件起，'
         '生产 15-25 天，免费协助办理尼日利亚 SONCAP / Form M / PAAR 文件，支持混柜、免费样品。',
         '',

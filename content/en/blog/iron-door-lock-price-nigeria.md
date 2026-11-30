@@ -18,7 +18,7 @@ faqs:
   - question: "What is the MOQ for door locks from China?"
     answer: "100 pieces per model for door locks. Mixed models in one container accepted. Smaller orders possible for sample/testing. Contact SOLA Hardware for flexibility."
   - question: "Are SOLA Hardware door locks good quality?"
-    answer: "Yes. Sourced from ISO 9001 partner factories, with SGS / CE reports on request. Iron plate with aluminum handle construction. Exporting to Africa since 2016, serving wholesalers in Nigeria, Ghana and Kenya."
+    answer: "Yes. Sourced from ISO 9001 factories, with SGS / CE reports on request. Iron plate with aluminum handle construction. Exporting to Africa since 2016, serving wholesalers in Nigeria, Ghana and Kenya."
 
 seotitle: "Iron Door Lock Price Nigeria 2026: $2.50-$6"
 tldr: "Iron door locks cost $2.50–$5.00 per piece FOB Yiwu in 2026 (lock sets $10–$30). MOQ is 50 pcs or 50 sets, production takes 15–25 days, and sea freight to Lagos adds 25–35 days. Coastal buyers should specify SS304 or chrome-plated bodies, not bare iron."

@@ -16,7 +16,7 @@ faqs:
   - question: "Do you supply keyed-alike padlocks?"
     answer: "Yes. The YGTK waterproof round steel padlock can be supplied keyed alike so one key opens a whole building — used for schools, hotels and multi-unit properties."
   - question: "What certifications and documents come with the order?"
-    answer: "ISO 9001 partner factories with SGS / CE reports on request, plus SONCAP, Form M and PAAR support for Nigerian import at no extra paperwork fee. Commercial invoice, packing list and bill of lading are issued with every shipment."
+    answer: "ISO 9001 factories with SGS / CE reports on request, plus SONCAP, Form M and PAAR support for Nigerian import at no extra paperwork fee. Commercial invoice, packing list and bill of lading are issued with every shipment."
   - question: "How long does delivery to Nigeria take?"
     answer: "Production takes 15-25 days after deposit. Sea freight is 25-35 days to Lagos (Apapa or Tin Can) and about 30-40 days to Onne. Samples ship in 5-7 days."
 tldr: "Padlocks run $0.42-$2.71 per piece FOB Yiwu across 30-100mm sizes, with waterproof plastic-cover models at $0.94-$2.28. MOQ 50 pieces per model, 15-25 days production."

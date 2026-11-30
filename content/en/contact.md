@@ -15,7 +15,7 @@ SOLA Hardware (JH HARDWARE) is a leading manufacturer and exporter of door hardw
 - 📋 **Full Documentation Support** — Form M, SONCAP, Bill of Lading, PAAR
 - 🇳🇬 **[Nigeria Market Specialized](/nigeria/)** — serving Lagos, Abuja, Port Harcourt and Onitsha wholesalers
 - 🚢 **Fast Shipping** — 15-25 days from Ningbo to Lagos
-- ✅ **SGS / CE reports from partner factories on request**
+- ✅ **SGS / CE reports from the production line on request**
 - 📦 **Samples shipped, freight collect** — inspect quality before ordering
 
 ### Contact Methods

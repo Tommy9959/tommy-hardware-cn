@@ -13,7 +13,7 @@ image: "/images/products/door-locks/9129-113.jpg"
 
 ## 🏭 Factory Direct Supply | Exporting to Africa Since 2016
 
-**[SOLA](/about/)** is a door hardware brand supplying high-quality door handles, door locks, door hinges and sliding tracks from partner factories in Zhejiang and Guangdong. Since 2016 we have shipped to hardware wholesalers across Nigeria, West Africa and the Middle East.
+**[SOLA](/about/)** is a door hardware brand supplying high-quality door handles, door locks, door hinges and sliding tracks from ISO 9001 factories in Zhejiang and Guangdong. Since 2016 we have shipped to hardware wholesalers across Nigeria, West Africa and the Middle East.
 
 ### 🎯 Our Core Products
 
@@ -28,7 +28,7 @@ image: "/images/products/door-locks/9129-113.jpg"
 ### ✅ Why Choose Us?
 
 **🏆 Quality & Compliance**
-- SGS / CE reports from partner factories on request
+- SGS / CE reports from the production line on request
 - Pre-shipment inspection with photo evidence
 - Made to the confirmed sample & spec sheet
 - Third-party inspection by your agent
@@ -64,7 +64,7 @@ Get a free quote within 2 hours!
 
 ### 🏆 SOLA Brand - Trusted by 500+ African Importers
 
-SOLA has become a trusted name in the African door hardware market, specializing in **interior door locks** and **door handles** sourced from ISO 9001 certified partner factories. [Learn more about SOLA brand →](/about/)
+SOLA has become a trusted name in the African door hardware market, specializing in **interior door locks** and **door handles** sourced from ISO 9001 certified factories. [Learn more about SOLA brand →](/about/)
 
 ---
 

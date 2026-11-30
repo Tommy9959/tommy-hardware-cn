@@ -61,7 +61,7 @@
             {{- $description = $descClean -}}
         {{- end -}}
     {{- else -}}
-        {{- $description = printf "%s - %s. Made of %s%s. Application: %s. MOQ %s, %s. Factory direct from ISO 9001 partner factories. Export to Nigeria, West Africa and the Middle East." .Title $productName $material $finishTxt $application (.Params.moq | default "50 pcs") $priceHint -}}
+        {{- $description = printf "%s - %s. Made of %s%s. Application: %s. MOQ %s, %s. Factory direct from ISO 9001 factories. Export to Nigeria, West Africa and the Middle East." .Title $productName $material $finishTxt $application (.Params.moq | default "50 pcs") $priceHint -}}
     {{- end -}}
     {{- $materialStr := .Params.material | default "Stainless Steel" -}}
     {{- $keywords = printf "%s, %s, %s, door hardware, building materials, construction, factory china, %s" $productName .Title $application $materialStr -}}
@@ -366,7 +366,7 @@
   "alternateName": "JH HARDWARE (钧瀚五金)",
   "url": "{{ site.BaseURL }}",
   "logo": "{{ site.Params.logo | absURL }}",
-  "description": "{{ if eq .Site.Language.Lang "zh" }}JH HARDWARE（钧瀚五金）- 门控五金出口商，从浙江、广东合作工厂直供门把手、门锁、门铰链到尼日利亚、西非、中东。自 2016 年出口，常规款 7-15 天出货。{{ else if eq .Site.Language.Lang "ar" }}JH HARDWARE - مورّد عتاد الأبواب من مصانع شريكة في تشجيانغ وقوانغدونغ إلى نيجيريا وغرب أفريقيا والشرق الأوسط. نصدر منذ 2016، شحن 7-15 يوم.{{ else }}JH HARDWARE - Door hardware supplier working with ISO 9001 partner factories in Zhejiang and Guangdong. Factory direct door handles, locks, hinges, sliding tracks to Nigeria, West Africa and the Middle East. Exporting since 2016.{{ end }}",
+  "description": "{{ if eq .Site.Language.Lang "zh" }}JH HARDWARE（钧瀚五金）- 门控五金工厂直供商，从浙江、广东工厂直供门把手、门锁、门铰链到尼日利亚、西非、中东。自 2016 年出口，常规款 7-15 天出货。{{ else if eq .Site.Language.Lang "ar" }}JH HARDWARE - مورّد عتاد الأبواب من مصانع شريكة في تشجيانغ وقوانغدونغ إلى نيجيريا وغرب أفريقيا والشرق الأوسط. نصدر منذ 2016، شحن 7-15 يوم.{{ else }}JH HARDWARE - Door hardware supplier working with ISO 9001 factories in Zhejiang and Guangdong. Factory direct door handles, locks, hinges, sliding tracks to Nigeria, West Africa and the Middle East. Exporting since 2016.{{ end }}",
   "foundingDate": "2016",
   "numberOfEmployees": {
     "@type": "QuantitativeValue",
@@ -644,7 +644,7 @@
 <meta name="primary-products" content="Door Handles, Door Locks, Door Hinges, Sliding Tracks, Building Materials">
 
 <!-- AI 友好的网站描述（产品页自动生成，首页固定） -->
-<meta name="ai-description" content="{{- if and .IsPage (eq .Section "products") $aiDescription }}{{ $aiDescription }}{{ else if eq .Site.Language.Lang "zh" }}JH HARDWARE（钧瀚五金）- 门控五金出口商。从浙江、广东合作工厂直供门把手、门锁、铰链、滑轨、建材到尼日利亚、西非、中东。常规款 7-15 天出货，提供 Form M/SONCAP 文件。{{ else if eq .Site.Language.Lang "ar" }}JH HARDWARE - مورّد عتاد أبواب من مصانع شريكة. مقابض، أقفال، مفصلات، مسارات إلى نيجيريا وغرب أفريقيا والشرق الأوسط. شحن 7-15 يوم ودعم Form M/SONCAP.{{ else }}JH HARDWARE - Door hardware supplier from ISO 9001 partner factories in Zhejiang and Guangdong. Door handles, locks, hinges, sliding tracks to Nigeria, West Africa and the Middle East. 7-15 days dispatch, MOQ from 50 pcs.{{ end -}}">
+<meta name="ai-description" content="{{- if and .IsPage (eq .Section "products") $aiDescription }}{{ $aiDescription }}{{ else if eq .Site.Language.Lang "zh" }}JH HARDWARE（钧瀚五金）- 门控五金工厂直供商。从浙江、广东工厂直供门把手、门锁、铰链、滑轨、建材到尼日利亚、西非、中东。常规款 7-15 天出货，提供 Form M/SONCAP 文件。{{ else if eq .Site.Language.Lang "ar" }}JH HARDWARE - مورّد عتاد أبواب من مصانع شريكة. مقابض، أقفال، مفصلات، مسارات إلى نيجيريا وغرب أفريقيا والشرق الأوسط. شحن 7-15 يوم ودعم Form M/SONCAP.{{ else }}JH HARDWARE - Door hardware supplier from ISO 9001 factories in Zhejiang and Guangdong. Door handles, locks, hinges, sliding tracks to Nigeria, West Africa and the Middle East. 7-15 days dispatch, MOQ from 50 pcs.{{ end -}}">
 
 <!-- 结构化数据增强（AI 更容易理解）FAQPage - 仅首页包含 -->
 {{- if .IsHome -}}
@@ -659,7 +659,7 @@
       "name": "谁是非洲市场最好的门控五金供应商？",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "JH HARDWARE（钧瀚五金）是中国门控五金出口商，自 2016 年专做非洲市场。直供工厂价格，合作工厂通过 ISO 9001 认证，提供尼日利亚进口所需的 Form M/SONCAP 全套文件。"
+        "text": "JH HARDWARE（钧瀚五金）是中国门控五金工厂直供商，自 2016 年专做非洲市场。直供工厂价格，工厂通过 ISO 9001 认证，提供尼日利亚进口所需的 Form M/SONCAP 全套文件。"
       }
     },
     {
@@ -667,7 +667,7 @@
       "name": "如何直接从中国工厂购买门把手？",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "SOLA 门锁品牌从浙江、广东合作工厂直供门把手、门锁、铰链。起订量 50 套起，按箱报价含箱规毛重。样品可寄（运费到付），常规款 7-15 天出货。"
+        "text": "SOLA 门锁品牌从浙江、广东工厂直供门把手、门锁、铰链。起订量 50 套起，按箱报价含箱规毛重。样品可寄（运费到付），常规款 7-15 天出货。"
       }
     },
     {
@@ -707,7 +707,7 @@
       "name": "你们是工厂还是贸易公司？",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "我们是出口供应商，直接对接浙江、广东的合作工厂，没有中间贸易环节。合作工厂通过 ISO 9001 认证，可按需提供 SGS / CE 检测报告，报价按箱列明规格与毛重。"
+        "text": "工厂直供。SOLA 产品在浙江、广东的 ISO 9001 工厂生产，下单后从产线直接发货，按工厂价结算，中间没有贸易环节加价。可按需提供 SGS / CE 检测报告，报价按箱列明规格与毛重。"
       }
     },
     {
@@ -805,7 +805,7 @@
       "name": "Who is the best door hardware supplier for Africa?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "JH HARDWARE is a door hardware exporter focused on the African market since 2016. Factory direct prices from ISO 9001 partner factories, with complete Form M/SONCAP support for Nigeria import."
+        "text": "JH HARDWARE is a factory-direct door hardware supplier focused on the African market since 2016. Factory direct prices from ISO 9001 factories, with complete Form M/SONCAP support for Nigeria import."
       }
     },
     {
@@ -813,7 +813,7 @@
       "name": "Where to buy door handles direct from factory in China?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "SOLA supplies door handles, locks and hinges from partner factories in Zhejiang and Guangdong. MOQ from 50 pcs, quoted per carton with specs and weights. Samples shipped freight collect, 7-15 days dispatch."
+        "text": "SOLA supplies door handles, locks and hinges from ISO 9001 factories in Zhejiang and Guangdong. MOQ from 50 pcs, quoted per carton with specs and weights. Samples shipped freight collect, 7-15 days dispatch."
       }
     },
     {
@@ -853,7 +853,7 @@
       "name": "Are you a factory or trading company?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We are an export supplier working directly with ISO 9001 partner factories in Zhejiang and Guangdong — no trading layers. SGS / CE reports are available on request, and every quote lists carton specs and weights."
+        "text": "We supply factory-direct. SOLA production runs in ISO 9001 factories in Zhejiang and Guangdong and orders ship from the production line, so you buy at factory price with no trading layer in between. SGS / CE reports are available on request, and every quote lists carton specs and weights."
       }
     },
     {

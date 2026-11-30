@@ -139,7 +139,7 @@ If you are not sure which rating your door needs, send us the leaf weight and th
 
 ## Why Buy Direct from SOLA Hardware?
 
-We source door hinges from ISO 9001 certified partner factories with strict material control:
+We source door hinges from ISO 9001 certified factories with strict material control:
 - **100% SS304 material** — no mixed steel, no shortcuts
 - **Salt spray tested** — minimum 48 hours resistance
 - **Factory direct pricing** — no middleman markup
