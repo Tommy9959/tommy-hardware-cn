@@ -28,15 +28,17 @@
 {{- $stem := strings.TrimSuffix $ext $src -}}
 {{- $webpSrc := printf "%s.webp" $stem -}}
 {{- $w400 := printf "%s-400.webp" $stem -}}
+{{- $w480 := printf "%s-480.webp" $stem -}}
 {{- $w800 := printf "%s-800.webp" $stem -}}
 
 {{- $has400 := and (ne $ext ".svg") (fileExists (replace $w400 "/images/" "/static/images/")) -}}
+{{- $has480 := and (ne $ext ".svg") (fileExists (replace $w480 "/images/" "/static/images/")) -}}
 {{- $has800 := and (ne $ext ".svg") (fileExists (replace $w800 "/images/" "/static/images/")) -}}
 {{- $hasWebp := and (ne $ext ".svg") (fileExists (replace $webpSrc "/images/" "/static/images/")) -}}
 
 <picture>
   {{- if and $has400 $has800 }}
-  <source type="image/webp" srcset="{{ $w400 }} 400w, {{ $w800 }} 800w" sizes="{{ $sizes }}">
+  <source type="image/webp" srcset="{{ $w400 }} 400w{{ if $has480 }}, {{ $w480 }} 480w{{ end }}, {{ $w800 }} 800w" sizes="{{ $sizes }}">
   {{- else if $hasWebp }}
   <source srcset="{{ $webpSrc }}" type="image/webp">
   {{- end }}
