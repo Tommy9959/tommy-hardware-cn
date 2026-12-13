@@ -152,7 +152,7 @@
     <link rel="apple-touch-icon" sizes="180x180" href="/images/logo/apple-touch-icon.png">
     
     
-    <link rel="stylesheet" href="/css/style.css?v=1796042039">
+    <link rel="stylesheet" href="/css/style.css?v=1797171371">
     
     
     
@@ -246,6 +246,16 @@
             </div>
         </div>
     </header>
+
+    <div class="quote-bar">
+  <div class="quote-bar-inner">
+    <span class="quote-bar-text"><strong>2 小时内报价</strong> · 120 个型号现货价 · 免费样品</span>
+    <span class="quote-bar-actions">
+      <a class="quote-bar-btn quote-bar-wa" href="https://wa.me/8618358008400?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E9%97%AE%E4%B8%80%E4%B8%8B%E8%BF%99%E4%B8%AA%E9%A1%B5%E9%9D%A2%E7%9A%84%E4%BA%A7%E5%93%81%E4%BB%B7%E6%A0%BC%E5%92%8C%E8%B5%B7%E8%AE%A2%E9%87%8F%EF%BC%9A%E4%B8%AD%E5%9B%BD%E5%87%BA%E5%8F%A3%E5%B0%BC%E6%97%A5%E5%88%A9%E4%BA%9A%E5%BB%BA%E6%9D%90&#43;2026&#43;%E2%80%94&#43;%E7%93%B7%E7%A0%96%E8%83%B6%E3%80%81%E9%98%B2%E6%B0%B4%E6%B6%82%E6%96%99%E3%80%81%E5%A2%99%E7%BA%B8%E3%80%81PVC%E5%90%8A%E9%A1%B6%E6%89%B9%E5%8F%91%E6%8C%87%E5%8D%97" target="_blank" rel="noopener">WhatsApp 询价</a>
+      <a class="quote-bar-btn ghost" href="/zh/price-index/">全部价格总表</a>
+    </span>
+  </div>
+</div>
 
     
     <main class="site-main">
@@ -933,7 +943,8 @@
     };
     if (href.indexOf('wa.me') > -1 || href.indexOf('api.whatsapp.com') > -1) {
       p.placement = cls.indexOf('whatsapp-float') > -1 ? 'float_button'
-        : (cls.indexOf('share-') > -1 ? 'share' : 'inline');
+        : (cls.indexOf('quote-bar') > -1 ? 'quote_bar'
+        : (cls.indexOf('share-') > -1 ? 'share' : 'inline'));
       send('whatsapp_click', p);
     } else if (href.indexOf('mailto:') === 0) {
       send('email_click', p);

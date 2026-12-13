@@ -217,7 +217,7 @@
     <link rel="apple-touch-icon" sizes="180x180" href="/images/logo/apple-touch-icon.png">
     
     
-    <link rel="stylesheet" href="/css/style.css?v=1796042039">
+    <link rel="stylesheet" href="/css/style.css?v=1797171371">
     
     
     
@@ -311,6 +311,16 @@
             </div>
         </div>
     </header>
+
+    <div class="quote-bar">
+  <div class="quote-bar-inner">
+    <span class="quote-bar-text"><strong>Quote in ~2 hours</strong> · 120 models with FOB prices · free samples</span>
+    <span class="quote-bar-actions">
+      <a class="quote-bar-btn quote-bar-wa" href="https://wa.me/8618358008400?text=Hi%2C&#43;please&#43;send&#43;me&#43;prices&#43;and&#43;MOQ&#43;for%3A&#43;9129-352&#43;Iron&#43;Door&#43;Lock&#43;Wholesale%3A&#43;%243.00-5.00" target="_blank" rel="noopener">WhatsApp us</a>
+      <a class="quote-bar-btn ghost" href="/price-index/">Full price list</a>
+    </span>
+  </div>
+</div>
 
     
     <main class="site-main">
@@ -1926,7 +1936,8 @@ document.querySelectorAll('.thumbnail').forEach(thumb => {
     };
     if (href.indexOf('wa.me') > -1 || href.indexOf('api.whatsapp.com') > -1) {
       p.placement = cls.indexOf('whatsapp-float') > -1 ? 'float_button'
-        : (cls.indexOf('share-') > -1 ? 'share' : 'inline');
+        : (cls.indexOf('quote-bar') > -1 ? 'quote_bar'
+        : (cls.indexOf('share-') > -1 ? 'share' : 'inline'));
       send('whatsapp_click', p);
     } else if (href.indexOf('mailto:') === 0) {
       send('email_click', p);

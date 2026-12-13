@@ -281,7 +281,7 @@
     <link rel="apple-touch-icon" sizes="180x180" href="/images/logo/apple-touch-icon.png">
     
     
-    <link rel="stylesheet" href="/css/style.css?v=1796042039">
+    <link rel="stylesheet" href="/css/style.css?v=1797171372">
     
     
     
@@ -379,9 +379,11 @@
     </header>
 
     
+
+    
     <main class="site-main">
         
-<link rel="stylesheet" href="/css/homepage.min.css?v=1796042039">
+<link rel="stylesheet" href="/css/homepage.min.css?v=1797171372">
 
 
 
@@ -1552,7 +1554,7 @@
                 <a href="/ar/products/padlocks/">
                     
                     <div class="product-img-wrapper">
-                        <picture><source srcset="/images/products/padlocks/sf.webp" type="image/webp"><img src="/images/products/padlocks/sf.jpg" 
+                        <picture><source srcset="/images/products/padlocks/sfn.webp" type="image/webp"><img src="/images/products/padlocks/sfn.jpg" 
        alt="Padlocks" 
        class="product-card-img" 
        loading="lazy" 
@@ -1571,7 +1573,7 @@
                 <a href="/ar/products/door-locks/">
                     
                     <div class="product-img-wrapper">
-                        <picture><source srcset="/images/products/door-locks/905-113.webp" type="image/webp"><img src="/images/products/door-locks/905-113.jpg" 
+                        <picture><source srcset="/images/products/door-locks/905-126.webp" type="image/webp"><img src="/images/products/door-locks/905-126.jpg" 
        alt="Door Locks" 
        class="product-card-img" 
        loading="lazy" 
@@ -1590,7 +1592,7 @@
                 <a href="/ar/products/door-hinges/">
                     
                     <div class="product-img-wrapper">
-                        <picture><source srcset="/images/products/door-hinges/hinge-261.webp" type="image/webp"><img src="/images/products/door-hinges/hinge-261.jpg" 
+                        <picture><source srcset="/images/products/door-hinges/hinge-40302.webp" type="image/webp"><img src="/images/products/door-hinges/hinge-40302.jpg" 
        alt="Door Hinges" 
        class="product-card-img" 
        loading="lazy" 
@@ -1950,7 +1952,8 @@
     };
     if (href.indexOf('wa.me') > -1 || href.indexOf('api.whatsapp.com') > -1) {
       p.placement = cls.indexOf('whatsapp-float') > -1 ? 'float_button'
-        : (cls.indexOf('share-') > -1 ? 'share' : 'inline');
+        : (cls.indexOf('quote-bar') > -1 ? 'quote_bar'
+        : (cls.indexOf('share-') > -1 ? 'share' : 'inline'));
       send('whatsapp_click', p);
     } else if (href.indexOf('mailto:') === 0) {
       send('email_click', p);

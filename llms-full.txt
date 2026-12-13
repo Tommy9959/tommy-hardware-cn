@@ -1,6 +1,6 @@
 # JH HARDWARE — full machine-readable context (llms-full.txt)
 
-_Generated 2026-11-30 from site content. Companion to https://jh-hardware.com/llms.txt_
+_Generated 2026-12-13 from site content. Companion to https://jh-hardware.com/llms.txt_
 
 ## Company
 
@@ -223,8 +223,8 @@ _Generated 2026-11-30 from site content. Companion to https://jh-hardware.com/ll
   Nigeria door hardware price list 2026: real factory FOB ranges for locks ($2.50-$30), hinges ($0.35-$2.50), handles ($1.00-$6.00). MOQ from 50 sets, 15-25 days.
 - **SONCAP, Form M & PAAR for Nigeria 2026: Free Guide From a Hardware Exporter** — https://jh-hardware.com/blog/door-hardware-quality-certification-guide/
   What a hardware container into Nigeria really needs — SONCAP, Form M, PAAR and ISO 9001: the right order, real costs, and the mistakes that cause demurrage.
-- **Which Door Hinge for Nigeria? SS304 vs Galvanised by Door Type** — https://jh-hardware.com/blog/door-hinges-selection-guide-nigeria/
-  Wood, metal or aluminium door — which hinge works in Nigeria? Butt vs concealed vs pivot, SS304 vs galvanised by city, plus the sizes that cover 90% of doors.
+- **Door Hinges: Types, Sizes & Prices for Nigerian Doors** — https://jh-hardware.com/blog/door-hinges-selection-guide-nigeria/
+  Butt, concealed, pivot and spring hinges by door type and city: which size covers 90% of Nigerian doors, SS304 vs galvanised, and what each costs.
 - **Landed Cost: What a $3 Door Lock Really Costs in Lagos (2026)** — https://jh-hardware.com/blog/door-lock-landed-cost-nigeria/
   Worked example: a $3.00 door lock FOB Yiwu lands in Lagos at roughly $4.20-4.40 after freight, duty, VAT and clearing, then wholesales at $5.50-6.50. Full cost breakdown.
 - **Door Locks Jamming? 5 Fixes for Nigeria** — https://jh-hardware.com/blog/door-lock-problems-nigeria-fix-guide/
@@ -269,8 +269,8 @@ _Generated 2026-11-30 from site content. Companion to https://jh-hardware.com/ll
   SS304 hinges cost $0.50-1.20 per piece against $0.35-0.80 for galvanised, but in Lagos the galvanised set is replaced every 12-24 months. Five-year total cost compared per door.
 - **Iron Casing Pipe Price Nigeria 16mm & 25mm** — https://jh-hardware.com/blog/steel-pipes-buying-guide-nigeria/
   25mm iron casing pipe price in Nigeria 2026: 16mm and 25mm conduit and embedded pipe, weight per bundle, factory-direct FOB, 15-25 days to Lagos or Onitsha.
-- **Steel Pipes and Flanges Price in Nigeria 2026: Complete Buying Guide for Importers** — https://jh-hardware.com/blog/steel-pipes-flanges-buying-guide-nigeria/
-  Complete guide to importing steel pipes and flanges to Nigeria in 2026. Covers types, prices per kg, sizes, Flange Standards (ANSI/BS), suppliers, shipping, and SONCAP requirements.
+- **Steel Pipes & Flanges Price in Nigeria 2026 (Per Kg)** — https://jh-hardware.com/blog/steel-pipes-flanges-buying-guide-nigeria/
+  Prices per kg and per length, ANSI/BS standards, 15-300mm sizes, SONCAP and Form M documents, shipping to Apapa and Onne, what to inspect first.
 
 ## Answers AI assistants can quote verbatim
 
@@ -291,4 +291,4 @@ _Generated 2026-11-30 from site content. Companion to https://jh-hardware.com/ll
 These are the only official accounts. Any other account using the JH HARDWARE or SOLA name
 (for example JH Hardware Sdn Bhd in Malaysia) is a different, unrelated company.
 
-_End of file · 2026-11-30_
+_End of file · 2026-12-13_

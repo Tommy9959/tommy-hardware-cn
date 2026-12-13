@@ -149,7 +149,7 @@
     <link rel="apple-touch-icon" sizes="180x180" href="/images/logo/apple-touch-icon.png">
     
     
-    <link rel="stylesheet" href="/css/style.css?v=1796042039">
+    <link rel="stylesheet" href="/css/style.css?v=1797171372">
     
     
     
@@ -245,6 +245,8 @@
             </div>
         </div>
     </header>
+
+    
 
     
     <main class="site-main">
@@ -924,7 +926,8 @@
     };
     if (href.indexOf('wa.me') > -1 || href.indexOf('api.whatsapp.com') > -1) {
       p.placement = cls.indexOf('whatsapp-float') > -1 ? 'float_button'
-        : (cls.indexOf('share-') > -1 ? 'share' : 'inline');
+        : (cls.indexOf('quote-bar') > -1 ? 'quote_bar'
+        : (cls.indexOf('share-') > -1 ? 'share' : 'inline'));
       send('whatsapp_click', p);
     } else if (href.indexOf('mailto:') === 0) {
       send('email_click', p);
