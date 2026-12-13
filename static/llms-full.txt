@@ -1,6 +1,6 @@
 # JH HARDWARE — full machine-readable context (llms-full.txt)
 
-_Generated 2026-12-13 from site content. Companion to https://jh-hardware.com/llms.txt_
+_Generated 2026-12-14 from site content. Companion to https://jh-hardware.com/llms.txt_
 
 ## Company
 
@@ -291,4 +291,4 @@ _Generated 2026-12-13 from site content. Companion to https://jh-hardware.com/ll
 These are the only official accounts. Any other account using the JH HARDWARE or SOLA name
 (for example JH Hardware Sdn Bhd in Malaysia) is a different, unrelated company.
 
-_End of file · 2026-12-13_
+_End of file · 2026-12-14_
