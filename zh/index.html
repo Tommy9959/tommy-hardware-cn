@@ -276,7 +276,7 @@
     <link rel="apple-touch-icon" sizes="180x180" href="/images/logo/apple-touch-icon.png">
     
     
-    <link rel="stylesheet" href="/css/style.css?v=1797172348">
+    <link rel="stylesheet" href="/css/style.css?v=1797172497">
     
     
     
@@ -297,7 +297,7 @@
           s.src = 'https://www.googletagmanager.com/gtag/js?id=' + id;
           document.head.appendChild(s);
         }
-        ['mousemove','touchstart','keydown'].forEach(function(e){
+        ['scroll','touchstart','keydown','click'].forEach(function(e){
           window.addEventListener(e, load, {once:true, passive:true});
         });
         setTimeout(load, 15000);
@@ -392,7 +392,7 @@
     
     <main class="site-main">
         
-<link rel="stylesheet" href="/css/homepage.min.css?v=1797172348">
+<link rel="stylesheet" href="/css/homepage.min.css?v=1797172497">
 
 
 
@@ -1564,8 +1564,8 @@
                     
                     <div class="product-img-wrapper">
                         <picture>
-  <source srcset="/images/products/padlocks/hlv.webp" type="image/webp">
-  <img src="/images/products/padlocks/hlv.jpg"
+  <source type="image/webp" srcset="/images/products/padlocks/sf-400.webp 400w, /images/products/padlocks/sf-480.webp 480w" sizes="(max-width: 640px) 90vw, 300px">
+  <img src="/images/products/padlocks/sf.jpg"
        alt="Padlocks"
        class="product-card-img"
        loading="lazy"
@@ -1587,8 +1587,8 @@
                     
                     <div class="product-img-wrapper">
                         <picture>
-  <source type="image/webp" srcset="/images/products/door-locks/9379-183-400.webp 400w" sizes="(max-width: 640px) 90vw, 300px">
-  <img src="/images/products/door-locks/9379-183.jpg"
+  <source type="image/webp" srcset="/images/products/door-locks/955-330-400.webp 400w" sizes="(max-width: 640px) 90vw, 300px">
+  <img src="/images/products/door-locks/955-330.jpg"
        alt="Door Locks"
        class="product-card-img"
        loading="lazy"
