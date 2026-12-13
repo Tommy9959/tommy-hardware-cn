@@ -1,17 +1,18 @@
 {{- /* 
-  img-webp.html — 自动输出 <picture> 标签，WebP + fallback 到原格式
-  用法: 
-    {{ partial "img-webp" (dict 
+  img-webp.html — 输出响应式 <picture>：400w/800w WebP + 原图兜底
+  用法:
+    {{ partial "img-webp" (dict
       "src" "/images/products/door-locks/dl-001.jpg"
-      "alt" "Door Lock" 
+      "alt" "Door Lock"
       "class" "product-img"
       "loading" "lazy"
-      "style" "width:100%;"
+      "sizes" "(max-width: 640px) 90vw, 300px"
+      "width" "300" "height" "225"
     ) }}
-  
-  src 支持 .jpg, .jpeg, .png，自动尝试对应的 .webp
-  如果 .webp 不存在，fallback 到原图
-  如果 src 是 SVG（.png 扩展名但实际是 SVG），直接输出 <img>
+
+  优先级：存在 <name>-400.webp / -800.webp → 输出 srcset（手机只下 400w，约为原图 1/8）
+          否则退回单个 .webp；再否则原图。
+  src 为 .jpg/.png/.webp 均可。SVG 直接 <img>。
 - */}}
 {{- $src := .src -}}
 {{- $alt := .alt | default "" -}}
@@ -20,24 +21,31 @@
 {{- $style := .style | default "" -}}
 {{- $width := .width | default "" -}}
 {{- $height := .height | default "" -}}
+{{- $sizes := .sizes | default "(max-width: 640px) 90vw, 300px" -}}
+{{- $priority := .fetchpriority | default "" -}}
 
-{{- /* 判断文件后缀 */ -}}
 {{- $ext := lower (path.Ext $src) -}}
-{{- $webpSrc := replace $src $ext ".webp" -}}
+{{- $stem := strings.TrimSuffix $ext $src -}}
+{{- $webpSrc := printf "%s.webp" $stem -}}
+{{- $w400 := printf "%s-400.webp" $stem -}}
+{{- $w800 := printf "%s-800.webp" $stem -}}
 
-{{- /* 只有在 .webp 文件真实存在时才输出 <source>，避免 404 裂图 */ -}}
-{{- $localWebp := replace $webpSrc "/images/" "/static/images/" -}}
-{{- $hasWebp := and (ne $ext ".svg") (fileExists $localWebp) -}}
+{{- $has400 := and (ne $ext ".svg") (fileExists (replace $w400 "/images/" "/static/images/")) -}}
+{{- $has800 := and (ne $ext ".svg") (fileExists (replace $w800 "/images/" "/static/images/")) -}}
+{{- $hasWebp := and (ne $ext ".svg") (fileExists (replace $webpSrc "/images/" "/static/images/")) -}}
 
-{{- /* 构建 <picture> 标签 */ -}}
 <picture>
-  {{- if $hasWebp -}}
+  {{- if and $has400 $has800 }}
+  <source type="image/webp" srcset="{{ $w400 }} 400w, {{ $w800 }} 800w" sizes="{{ $sizes }}">
+  {{- else if $hasWebp }}
   <source srcset="{{ $webpSrc }}" type="image/webp">
-  {{- end -}}
-  <img src="{{ $src }}" 
-       alt="{{ $alt }}" 
-       class="{{ $class }}" 
-       loading="{{ $loading }}" 
+  {{- end }}
+  <img src="{{ $src }}"
+       alt="{{ $alt }}"
+       class="{{ $class }}"
+       loading="{{ $loading }}"
+       decoding="async"
+       {{ with $priority }}fetchpriority="{{ . }}"{{ end }}
        {{ with $style }}style="{{ . | safeCSS }}"{{ end }}
        {{ with $width }}width="{{ . }}"{{ end }}
        {{ with $height }}height="{{ . }}"{{ end }}>
