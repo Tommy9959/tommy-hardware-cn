@@ -37,8 +37,11 @@
 {{- $hasWebp := and (ne $ext ".svg") (fileExists (replace $webpSrc "/images/" "/static/images/")) -}}
 
 <picture>
-  {{- if and $has400 $has800 }}
-  <source type="image/webp" srcset="{{ $w400 }} 400w{{ if $has480 }}, {{ $w480 }} 480w{{ end }}, {{ $w800 }} 800w" sizes="{{ $sizes }}">
+  {{- if $has400 }}
+  {{- $srcset := slice (printf "%s 400w" $w400) -}}
+  {{- if $has480 }}{{ $srcset = $srcset | append (printf "%s 480w" $w480) }}{{ end -}}
+  {{- if $has800 }}{{ $srcset = $srcset | append (printf "%s 800w" $w800) }}{{ end }}
+  <source type="image/webp" srcset="{{ delimit $srcset ", " }}" sizes="{{ $sizes }}">
   {{- else if $hasWebp }}
   <source srcset="{{ $webpSrc }}" type="image/webp">
   {{- end }}
