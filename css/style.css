@@ -1073,9 +1073,13 @@ img[loading="lazy"]:not([src]) { opacity: 0; }
     z-index: 1000;
     transition: all 0.3s;
     box-shadow: 2px 2px 15px rgba(0,0,0,0.3);
+    width: 56px; height: 56px; border-radius: 50%;
+    background: #25d366;
+    display: flex; align-items: center; justify-content: center;
 }
 .whatsapp-float:hover { transform: scale(1.15); }
 .whatsapp-float img { border-radius: 50%; }
+.whatsapp-float svg { width: 30px; height: 30px; display: block; }
 
 /* ===== 响应式设计 ===== */
 @media (max-width: 768px) {
