@@ -1,7 +1,8 @@
 {{- /*
-  性能提示 v3（面向尼日利亚移动网络）
+  性能提示 v4（面向尼日利亚移动网络）
   - 只保留真正会用的外部域名做 DNS 预解析（GA 已延迟加载，不做 preconnect）
-  - 每个页面最多预加载 1 张图（webp 变体），不再同时加载 webp+jpg
+  - 每个页面最多预加载 1 张图，且必须 fileExists 才输出：曾对 .png 型号
+    盲拼 .webp，结果每页多跑一次 404（全站 141 条死链）
   - 不再引用 upload.wikimedia.org（WhatsApp 图标已内联）
 */ -}}
 
@@ -9,15 +10,14 @@
 
 {{- if .IsHome -}}
   {{- with (default .Site.Params.logo .Site.Params.logoHeader) -}}
-  {{- $webpLogo := replace (replace . ".jpeg" ".webp") ".jpg" ".webp" -}}
-  <link rel="preload" href="{{ $webpLogo | relURL }}" as="image" fetchpriority="high">
+  {{- $cands := slice (replace (replace . ".jpeg" ".webp") ".jpg" ".webp") . -}}
+  {{- range $cands }}{{ if fileExists (replace . "/images/" "/static/images/") }}<link rel="preload" href="{{ . | relURL }}" as="image" fetchpriority="high">{{ break }}{{ end }}{{ end -}}
   {{- end -}}
 {{- else if and .IsPage (eq .Section "products") -}}
   {{- with .Params.image -}}
     {{- $ext := lower (path.Ext .) -}}
     {{- $stem := strings.TrimSuffix $ext . -}}
-    {{- $w800 := printf "%s-800.webp" $stem -}}
-    {{- $w := cond (fileExists (replace $w800 "/images/" "/static/images/")) $w800 (printf "%s.webp" $stem) -}}
-    <link rel="preload" href="{{ $w | relURL }}" as="image" fetchpriority="high">
+    {{- $cands := slice (printf "%s-480.webp" $stem) (printf "%s-800.webp" $stem) (printf "%s.webp" $stem) . -}}
+    {{- range $cands }}{{ if fileExists (replace . "/images/" "/static/images/") }}<link rel="preload" href="{{ . | relURL }}" as="image" fetchpriority="high">{{ break }}{{ end }}{{ end -}}
   {{- end -}}
 {{- end -}}
