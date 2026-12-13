@@ -202,7 +202,7 @@
     <link rel="apple-touch-icon" sizes="180x180" href="/images/logo/apple-touch-icon.png">
     
     
-    <link rel="stylesheet" href="/css/style.css?v=1797171781">
+    <link rel="stylesheet" href="/css/style.css?v=1797172189">
     
     
     
@@ -213,6 +213,9 @@
       gtag('config', 'G-EW8MR1LQWY');
       (function(){
         var id = 'G-EW8MR1LQWY', done = false;
+        var c = navigator.connection || navigator.mozConnection || {};
+        
+        if (c.saveData || c.effectiveType === 'slow-2g' || c.effectiveType === '2g') return;
         function load(){
           if (done) return; done = true;
           var s = document.createElement('script');
@@ -220,11 +223,10 @@
           s.src = 'https://www.googletagmanager.com/gtag/js?id=' + id;
           document.head.appendChild(s);
         }
-        ['scroll','mousemove','touchstart','keydown','click'].forEach(function(e){
+        ['mousemove','touchstart','keydown'].forEach(function(e){
           window.addEventListener(e, load, {once:true, passive:true});
         });
-        if ('requestIdleCallback' in window) { requestIdleCallback(load, {timeout:3500}); }
-        setTimeout(load, 3500);
+        setTimeout(load, 8000);
       })();
     </script>
     
@@ -353,7 +355,7 @@
             <div class="model-card">
                 
                 <picture>
-  <source type="image/webp" srcset="/images/products/padlocks/gtk-400.webp 400w, /images/products/padlocks/gtk-800.webp 800w" sizes="(max-width: 640px) 45vw, 260px">
+  <source type="image/webp" srcset="/images/products/padlocks/gtk-400.webp 400w, /images/products/padlocks/gtk-480.webp 480w, /images/products/padlocks/gtk-800.webp 800w" sizes="(max-width: 640px) 45vw, 260px">
   <img src="/images/products/padlocks/gtk.jpg"
        alt="GTK 防水套壳挂锁"
        class=""
@@ -431,7 +433,7 @@
             <div class="model-card">
                 
                 <picture>
-  <source type="image/webp" srcset="/images/products/padlocks/ltn-400.webp 400w, /images/products/padlocks/ltn-800.webp 800w" sizes="(max-width: 640px) 45vw, 260px">
+  <source type="image/webp" srcset="/images/products/padlocks/ltn-400.webp 400w, /images/products/padlocks/ltn-480.webp 480w, /images/products/padlocks/ltn-800.webp 800w" sizes="(max-width: 640px) 45vw, 260px">
   <img src="/images/products/padlocks/ltn.jpg"
        alt="LTN 仿铜榔头挂锁"
        class=""
@@ -483,7 +485,7 @@
             <div class="model-card">
                 
                 <picture>
-  <source type="image/webp" srcset="/images/products/padlocks/sfn-400.webp 400w, /images/products/padlocks/sfn-800.webp 800w" sizes="(max-width: 640px) 45vw, 260px">
+  <source type="image/webp" srcset="/images/products/padlocks/sfn-400.webp 400w, /images/products/padlocks/sfn-480.webp 480w, /images/products/padlocks/sfn-800.webp 800w" sizes="(max-width: 640px) 45vw, 260px">
   <img src="/images/products/padlocks/sfn.jpg"
        alt="SFN 四方直开喷金挂锁"
        class=""
@@ -509,7 +511,7 @@
             <div class="model-card">
                 
                 <picture>
-  <source type="image/webp" srcset="/images/products/padlocks/ygtk-400.webp 400w, /images/products/padlocks/ygtk-800.webp 800w" sizes="(max-width: 640px) 45vw, 260px">
+  <source type="image/webp" srcset="/images/products/padlocks/ygtk-400.webp 400w, /images/products/padlocks/ygtk-480.webp 480w, /images/products/padlocks/ygtk-800.webp 800w" sizes="(max-width: 640px) 45vw, 260px">
   <img src="/images/products/padlocks/ygtk.jpg"
        alt="YGTK 防水圆钢套壳挂锁"
        class=""
@@ -535,7 +537,7 @@
             <div class="model-card">
                 
                 <picture>
-  <source type="image/webp" srcset="/images/products/padlocks/yjn-400.webp 400w, /images/products/padlocks/yjn-800.webp 800w" sizes="(max-width: 640px) 45vw, 260px">
+  <source type="image/webp" srcset="/images/products/padlocks/yjn-400.webp 400w, /images/products/padlocks/yjn-480.webp 480w, /images/products/padlocks/yjn-800.webp 800w" sizes="(max-width: 640px) 45vw, 260px">
   <img src="/images/products/padlocks/yjn.jpg"
        alt="YJN 大圆角直开亚光挂锁"
        class=""

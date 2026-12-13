@@ -318,7 +318,7 @@
     <link rel="apple-touch-icon" sizes="180x180" href="/images/logo/apple-touch-icon.png">
     
     
-    <link rel="stylesheet" href="/css/style.css?v=1797171781">
+    <link rel="stylesheet" href="/css/style.css?v=1797172189">
     
     
     
@@ -329,6 +329,9 @@
       gtag('config', 'G-EW8MR1LQWY');
       (function(){
         var id = 'G-EW8MR1LQWY', done = false;
+        var c = navigator.connection || navigator.mozConnection || {};
+        
+        if (c.saveData || c.effectiveType === 'slow-2g' || c.effectiveType === '2g') return;
         function load(){
           if (done) return; done = true;
           var s = document.createElement('script');
@@ -336,11 +339,10 @@
           s.src = 'https://www.googletagmanager.com/gtag/js?id=' + id;
           document.head.appendChild(s);
         }
-        ['scroll','mousemove','touchstart','keydown','click'].forEach(function(e){
+        ['mousemove','touchstart','keydown'].forEach(function(e){
           window.addEventListener(e, load, {once:true, passive:true});
         });
-        if ('requestIdleCallback' in window) { requestIdleCallback(load, {timeout:3500}); }
-        setTimeout(load, 3500);
+        setTimeout(load, 8000);
       })();
     </script>
     
