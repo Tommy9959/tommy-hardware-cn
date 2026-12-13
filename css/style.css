@@ -1611,9 +1611,17 @@ pre, .site-main pre code {
 }
 .key-facts-table td { color: #2c3138; }
 
-@media (max-width: 640px) {
+@media (max-width: 768px) {
+    /* 覆盖 .site-main table 的 nowrap+滚动（那条规则是 0,1,1，必须用 0,2,0 才压得住） */
+    .site-main .key-facts-table {
+        display: table;
+        width: 100%;
+        white-space: normal;
+        overflow: visible;
+        font-size: .84rem;
+        table-layout: fixed;
+    }
+    .site-main .key-facts-table th { width: 38%; white-space: normal; padding-right: .35rem; }
+    .site-main .key-facts-table td { word-break: break-word; }
     .key-facts { padding: .85rem .9rem 1rem; }
-    .key-facts-table { font-size: .84rem; display: block; overflow-x: auto; }
-    .key-facts-table tbody { display: table; width: 100%; }
-    .key-facts-table th { width: 40%; white-space: normal; }
 }
