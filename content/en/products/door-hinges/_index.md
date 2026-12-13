@@ -43,6 +43,20 @@ faqs:
   - question: "What documentation do you provide for Nigerian imports?"
     answer: "We support SONCAP, Form M and PAAR at no extra paperwork fee, and issue the commercial invoice, packing list and bill of lading. Payment is 30% T/T deposit with 70% before shipment."
 tldr: "Door hinges run $0.35-$2.50 per piece FOB Yiwu: galvanised butt $0.35-$0.80, SS304 $0.50-$1.80, brass up to $2.50. MOQ 100 pieces per model. Coastal cities need SS304."
+facts_headline: "JH HARDWARE supplies 6 door hinge models at $0.35-$2.50 per piece FOB Yiwu, minimum 100 pcs per model, factory-direct since 2016 with SONCAP, Form M and PAAR support."
+key_facts:
+  - label: "Category"
+    value: "Door Hinges"
+  - label: "Models"
+    value: "6 models"
+  - label: "FOB price (Yiwu, 2026)"
+    value: "$0.35-$2.50 per piece"
+  - label: "MOQ"
+    value: "100 pcs per model"
+  - label: "Lead time"
+    value: "15-25 days production (20-30 days for custom finishes); 25-35 days sea freight Ningbo to Lagos, 30-40 days to Onne."
+  - label: "Terms"
+    value: "FOB Ningbo / CIF Lagos / CIF Onne; 30% T/T deposit, 70% before shipment; mixed containers accepted"
 ---
 
 ## Door Hinge Price in Nigeria (2026)

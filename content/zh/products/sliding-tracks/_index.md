@@ -38,6 +38,20 @@ faqs:
   a: "能，前提是镀锌 8-12 微米并加润滑脂；裸钢在沿海几个月就卡死。"
 - q: "支持 SONCAP 吗？"
   a: "支持。Form M、SONCAP、PAAR 我们准备，按 HS 8302 申报。"
+facts_headline: "JH HARDWARE 供应 6 个滑轨型号，FOB 义乌 $5.00-$12.00/件，每型号起订 500 米，2016 年起工厂直供，可协助 SONCAP、Form M、PAAR 单证。"
+key_facts:
+  - label: "品类"
+    value: "滑轨"
+  - label: "型号数"
+    value: "6 个"
+  - label: "FOB 价格（义乌，2026）"
+    value: "$5.00-$12.00 美元/件"
+  - label: "起订量"
+    value: "每型号 500 米"
+  - label: "交期"
+    value: "生产 15-25 天（定制表面处理 20-30 天）；宁波海运到拉各斯 25-35 天，到 Onne 30-40 天"
+  - label: "交易条款"
+    value: "FOB 宁波 / CIF 拉各斯 / CIF Onne；30% 定金，70% 发货前付清；可混柜"
 ---
 
 

@@ -21,6 +21,9 @@
             <p class="page-subtitle">{{ .Params.description }}</p>
         </div>
 
+        {{/* AI 可引用的事实块：价格/MOQ/交期，放在网格之前（Perplexity、豆包只读首屏） */}}
+        {{ partial "category-key-facts.html" . }}
+
         {{/* 分类介绍内容已移至产品网格下方，产品优先展示 */}}
 
         {{/* 如果是/products/页面，显示所有分类卡片 */}}

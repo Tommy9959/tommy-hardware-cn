@@ -39,6 +39,20 @@ faqs:
   - q: "What is the MOQ and lead time?"
     a: "One bundle per size for trial, full container loads for export pricing; 15-25 days production, 25-35 days to Lagos."
 tldr: "Iron casing pipes run $0.30-$3.00 per metre FOB Yiwu, with 16mm at $0.80-$1.80/m and 25mm at $1.20-$3.00/m. MOQ one bundle (20 pieces)."
+facts_headline: "JH HARDWARE supplies 6 iron casing pipe models at $0.30-$3.00 per piece FOB Yiwu, minimum 100 pcs per model, factory-direct since 2016 with SONCAP, Form M and PAAR support."
+key_facts:
+  - label: "Category"
+    value: "Iron Casing Pipes"
+  - label: "Models"
+    value: "6 models"
+  - label: "FOB price (Yiwu, 2026)"
+    value: "$0.30-$3.00 per piece"
+  - label: "MOQ"
+    value: "100 pcs per model"
+  - label: "Lead time"
+    value: "15-25 days production (20-30 days for custom finishes); 25-35 days sea freight Ningbo to Lagos, 30-40 days to Onne."
+  - label: "Terms"
+    value: "FOB Ningbo / CIF Lagos / CIF Onne; 30% T/T deposit, 70% before shipment; mixed containers accepted"
 ---
 ## Why Choose Our Iron Casing Pipes for Your Nigerian Building Projects?
 

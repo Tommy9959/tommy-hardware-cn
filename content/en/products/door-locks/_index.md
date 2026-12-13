@@ -5,7 +5,7 @@ faqs:
   - question: "What is the door lock price in Nigeria?"
     answer: "Factory-direct iron plate door locks run from $2.50/pc to $5.00/pc FOB Yiwu, with one lock set at $10.00-$30.00. In Lagos the same lock retails around N5,000-N10,000, so importing direct typically saves 40-50%."
   - question: "What is the MOQ for door locks?"
-    answer: "1000 sets per model at standard terms, or 1000 sets per model on some models. Trial orders of 100 pcs can be accepted for first-time buyers."
+    answer: "1,000 sets per model at standard terms. Trial orders of 100 pcs can be accepted for first-time buyers so the quality can be checked before a container order."
   - question: "Which door lock should I stock for steel security doors in Nigeria?"
     answer: "The iron plate aluminium handle mortise lock is the volume product: 755, 837, 955 and 905 series, AB antique bronze finish. It fits steel and wooden security doors and is what building-materials traders restock most often."
   - question: "What finishes are available?"
@@ -54,6 +54,20 @@ products:
     finish: "AB Antique Bronze"
 seotitle: "Door Lock Price in Nigeria 2026: $2.50/pc"
 tldr: "Door locks from Yiwu run $2.50-$5.00 per piece for iron plate mortise locks and $10-$30 for complete sets with cylinder and keys. MOQ 1000 sets per model (20 sets per carton), 15-25 days production, 25-35 days sea freight to Lagos."
+facts_headline: "JH HARDWARE supplies 57 door lock models at $2.50-$5.00 per piece FOB Yiwu, minimum 1,000 sets per model, factory-direct since 2016 with SONCAP, Form M and PAAR support."
+key_facts:
+  - label: "Category"
+    value: "Door Locks"
+  - label: "Models"
+    value: "57 models"
+  - label: "FOB price (Yiwu, 2026)"
+    value: "$2.50-$5.00 per piece"
+  - label: "MOQ"
+    value: "1,000 sets per model"
+  - label: "Lead time"
+    value: "15-25 days production (20-30 days for custom finishes); 25-35 days sea freight Ningbo to Lagos, 30-40 days to Onne."
+  - label: "Terms"
+    value: "FOB Ningbo / CIF Lagos / CIF Onne; 30% T/T deposit, 70% before shipment; mixed containers accepted"
 ---
 
 ## Door lock price in Nigeria — quick overview

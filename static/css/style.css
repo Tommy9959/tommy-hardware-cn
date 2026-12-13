@@ -1556,3 +1556,64 @@ pre, .site-main pre code {
   .quote-bar-actions { flex:1 1 100%; }
   .quote-bar-btn { flex:1; text-align:center; padding:7px 10px; }
 }
+
+/* ===== 类目页「关键数据」块（AI 引用友好） ===== */
+.key-facts {
+    background: #fbfaf6;
+    border: 1px solid #e6e1d3;
+    border-left: 4px solid #d4af37;
+    border-radius: 6px;
+    padding: 1rem 1.25rem 1.1rem;
+    margin: 0 0 1.75rem;
+}
+.key-facts-title {
+    font-size: 1.05rem;
+    margin: 0 0 .6rem;
+    color: #1f2328;
+    display: flex;
+    align-items: baseline;
+    gap: .6rem;
+    flex-wrap: wrap;
+}
+.key-facts-brand {
+    font-size: .72rem;
+    letter-spacing: .06em;
+    color: #8a8578;
+    font-weight: 600;
+}
+.key-facts-headline {
+    margin: 0 0 .85rem;
+    font-size: .95rem;
+    line-height: 1.6;
+    color: #2c3138;
+}
+.key-facts-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: .9rem;
+    white-space: normal;
+}
+.key-facts-table th,
+.key-facts-table td {
+    text-align: left;
+    vertical-align: top;
+    padding: .38rem .5rem;
+    border-top: 1px solid #ece7da;
+    line-height: 1.5;
+}
+.key-facts-table tr:first-child th,
+.key-facts-table tr:first-child td { border-top: 0; }
+.key-facts-table th {
+    width: 34%;
+    font-weight: 600;
+    color: #55504a;
+    white-space: nowrap;
+}
+.key-facts-table td { color: #2c3138; }
+
+@media (max-width: 640px) {
+    .key-facts { padding: .85rem .9rem 1rem; }
+    .key-facts-table { font-size: .84rem; display: block; overflow-x: auto; }
+    .key-facts-table tbody { display: table; width: 100%; }
+    .key-facts-table th { width: 40%; white-space: normal; }
+}

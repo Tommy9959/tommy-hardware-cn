@@ -41,6 +41,20 @@ faqs:
   - q: "What is the MOQ and lead time?"
     a: "500 pcs per model, mixed models accepted. Production takes 15-20 days after deposit, and sea freight to Lagos is about 30-45 days."
 tldr: "Sofa legs run $2.00-$6.00 per piece FOB Yiwu in wood, metal and plastic, 100mm to 200mm. MOQ 500 pieces per model."
+facts_headline: "JH HARDWARE supplies 6 sofa leg models at $2.00-$6.00 per piece FOB Yiwu, minimum 500 pcs per model, factory-direct since 2016 with SONCAP, Form M and PAAR support."
+key_facts:
+  - label: "Category"
+    value: "Sofa Legs"
+  - label: "Models"
+    value: "6 models"
+  - label: "FOB price (Yiwu, 2026)"
+    value: "$2.00-$6.00 per piece"
+  - label: "MOQ"
+    value: "500 pcs per model"
+  - label: "Lead time"
+    value: "15-25 days production (20-30 days for custom finishes); 25-35 days sea freight Ningbo to Lagos, 30-40 days to Onne."
+  - label: "Terms"
+    value: "FOB Ningbo / CIF Lagos / CIF Onne; 30% T/T deposit, 70% before shipment; mixed containers accepted"
 ---
 
 ## Sofa Legs Wholesale from China to Nigeria

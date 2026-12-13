@@ -20,6 +20,20 @@ faqs:
   - question: "How long does delivery to Nigeria take?"
     answer: "Production takes 15-25 days after deposit. Sea freight is 25-35 days to Lagos (Apapa or Tin Can) and about 30-40 days to Onne. Samples ship in 5-7 days."
 tldr: "Padlocks run $0.42-$2.71 per piece FOB Yiwu across 30-100mm sizes, with waterproof plastic-cover models at $0.94-$2.28. MOQ 50 pieces per model, 15-25 days production."
+facts_headline: "JH HARDWARE supplies 8 padlock models at $0.42-$2.71 per piece FOB Yiwu, minimum 50 pcs per model, factory-direct since 2016 with SONCAP, Form M and PAAR support."
+key_facts:
+  - label: "Category"
+    value: "Padlocks"
+  - label: "Models"
+    value: "8 models"
+  - label: "FOB price (Yiwu, 2026)"
+    value: "$0.42-$2.71 per piece"
+  - label: "MOQ"
+    value: "50 pcs per model"
+  - label: "Lead time"
+    value: "15-25 days production (20-30 days for custom finishes); 25-35 days sea freight Ningbo to Lagos, 30-40 days to Onne."
+  - label: "Terms"
+    value: "FOB Ningbo / CIF Lagos / CIF Onne; 30% T/T deposit, 70% before shipment; mixed containers accepted"
 ---
 
 ## Padlock Price in Nigeria (2026)

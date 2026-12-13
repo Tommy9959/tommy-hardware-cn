@@ -41,6 +41,20 @@ faqs:
   - q: "Can you match a sample or a catalogue photo?"
     a: "Yes. Send a photo or courier a sample and we will confirm the closest existing mould, or quote a new mould if volume justifies it."
 tldr: "Cabinet hardware runs $0.80-$3.50 per piece FOB Yiwu — 35mm cup hinges, ball-bearing slides and knobs or pulls. MOQ 100 pieces per model."
+facts_headline: "JH HARDWARE supplies 6 cabinet hardware models at $0.80-$3.50 per piece FOB Yiwu, minimum 100 pcs per model, factory-direct since 2016 with SONCAP, Form M and PAAR support."
+key_facts:
+  - label: "Category"
+    value: "Cabinet Hardware"
+  - label: "Models"
+    value: "6 models"
+  - label: "FOB price (Yiwu, 2026)"
+    value: "$0.80-$3.50 per piece"
+  - label: "MOQ"
+    value: "100 pcs per model"
+  - label: "Lead time"
+    value: "15-25 days production (20-30 days for custom finishes); 25-35 days sea freight Ningbo to Lagos, 30-40 days to Onne."
+  - label: "Terms"
+    value: "FOB Ningbo / CIF Lagos / CIF Onne; 30% T/T deposit, 70% before shipment; mixed containers accepted"
 ---
 
 ## Cabinet Hardware Wholesale from China to Nigeria

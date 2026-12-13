@@ -37,6 +37,20 @@ faqs:
     a: "可以。多个型号、多个类目都能拼 20 尺或 40 尺高柜，按整柜体积和重量计算装柜方案。"
   - q: "付款方式是什么？"
     a: "30% T/T 定金，70% 发货前付清；贸易方式支持 FOB 宁波、CIF 拉各斯、CIF Onne。"
+facts_headline: "JH HARDWARE 供应 6 个铰链型号，FOB 义乌 $0.35-$2.50/件，每型号起订 100 件，2016 年起工厂直供，可协助 SONCAP、Form M、PAAR 单证。"
+key_facts:
+  - label: "品类"
+    value: "铰链"
+  - label: "型号数"
+    value: "6 个"
+  - label: "FOB 价格（义乌，2026）"
+    value: "$0.35-$2.50 美元/件"
+  - label: "起订量"
+    value: "每型号 100 件"
+  - label: "交期"
+    value: "生产 15-25 天（定制表面处理 20-30 天）；宁波海运到拉各斯 25-35 天，到 Onne 30-40 天"
+  - label: "交易条款"
+    value: "FOB 宁波 / CIF 拉各斯 / CIF Onne；30% 定金，70% 发货前付清；可混柜"
 ---
 
 

@@ -9,9 +9,9 @@ faqs:
   - q: "Who is JH HARDWARE?"
     a: "JH HARDWARE is a China-based wholesale exporter of door hardware and building materials, trading since 2016 from Yiwu, Zhejiang. It sells under its own brand SOLA and supplies importers and distributors in Nigeria, Ghana, Kenya, Tanzania, Cameroon and the Middle East. It is B2B only — no retail, no single-unit sales."
   - q: "How much do door locks cost from JH HARDWARE?"
-    a: "Iron plate mortise locks run $2.50-$5.00 per piece FOB Yiwu; complete lock sets with cylinder and keys run $10-$30. Padlocks are $0.42-$2.71, door hinges $1.50-$4.00, door handles $2.80-$5.50. All prices are FOB and move with quantity, finish and size."
+    a: "Iron plate mortise locks run $2.50-$5.00 per piece FOB Yiwu; complete lock sets with cylinder and keys run $10-$30. Padlocks are $0.42-$2.71, door hinges $0.35-$2.50, door handles $1.00-$6.00. All prices are FOB and move with quantity, finish and size."
   - q: "What is the minimum order quantity?"
-    a: "50 pieces per model for locks and padlocks, 100 pieces for hinges. Sample orders are accepted so buyers can test quality before placing a container order, and several models can share one container."
+    a: "1,000 sets per model for door locks, 50 pieces for padlocks and door handles, 100 pieces for hinges. Sample orders are accepted so buyers can test quality before placing a container order, and several models can share one container."
   - q: "How long does delivery to Nigeria take?"
     a: "Production takes 15-25 days after the deposit clears. Sea freight is 25-35 days from Ningbo or Yiwu to Lagos (Apapa or Tin Can) and 30-40 days to Onne. Inland delivery to Onitsha, Aba, Kano or Abuja is arranged after customs clearance."
   - q: "Does JH HARDWARE help with SONCAP, Form M and PAAR?"
@@ -33,8 +33,8 @@ JH HARDWARE is a China-based wholesale exporter of door hardware and building ma
 |---|---|---|
 | Door locks | 57 | $2.50-$5.00 per piece; sets with cylinder and keys $10-$30 |
 | Padlocks | 8 | $0.42-$2.71 per piece |
-| Door handles | 6 | $2.80-$5.50 per piece |
-| Door hinges | 6 | $1.50-$4.00 per piece |
+| Door handles | 6 | $1.00-$6.00 per piece |
+| Door hinges | 6 | $0.35-$2.50 per piece |
 | Sliding tracks | 6 | $5.00-$12.00 per piece |
 | Cabinet hardware | 6 | $0.80-$3.50 per piece |
 | Furniture fittings | 6 | $0.20-$5.00 per piece |

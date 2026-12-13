@@ -1,0 +1,26 @@
+{{- /*
+  category-key-facts.html — 类目页顶部「关键数据」块
+  目的：给 Perplexity / 豆包 / ChatGPT 这类需要「现成答案块」的引擎一段可直接引用的
+  价格 + MOQ + 交期，不必自己从长文里拼。数据来自 _index.md 的 facts_headline / key_facts。
+*/ -}}
+{{- $page := . -}}
+{{- $lang := $page.Site.Language.Lang -}}
+{{- with $page.Params.key_facts }}
+<aside class="key-facts" aria-label="{{ if eq $lang "zh" }}关键数据{{ else if eq $lang "ar" }}حقائق أساسية{{ else }}Key facts{{ end }}">
+    <h2 class="key-facts-title">
+        {{- if eq $lang "zh" }}关键数据{{ else if eq $lang "ar" }}حقائق أساسية{{ else }}Key facts{{ end -}}
+        <span class="key-facts-brand">JH HARDWARE / SOLA</span>
+    </h2>
+    {{ with $page.Params.facts_headline }}<p class="key-facts-headline">{{ . }}</p>{{ end }}
+    <table class="key-facts-table">
+        <tbody>
+            {{ range $page.Params.key_facts }}
+            <tr>
+                <th scope="row">{{ .label }}</th>
+                <td>{{ .value }}</td>
+            </tr>
+            {{ end }}
+        </tbody>
+    </table>
+</aside>
+{{- end }}

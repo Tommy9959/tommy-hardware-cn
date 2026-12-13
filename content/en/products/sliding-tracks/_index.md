@@ -41,6 +41,20 @@ faqs:
   - q: "Do you support SONCAP for these products?"
     a: "Yes. We prepare Form M, SONCAP and PAAR documentation for sliding hardware, and we can ship under HS 8302.4200 or 8302.3000 depending on the item."
 tldr: "Drawer slides and sliding tracks run $5.00-$12.00 per piece FOB Yiwu, with weight rating rather than length driving the price. MOQ 100 pieces per model."
+facts_headline: "JH HARDWARE supplies 6 sliding track models at $5.00-$12.00 per piece FOB Yiwu, minimum 500 meters per model, factory-direct since 2016 with SONCAP, Form M and PAAR support."
+key_facts:
+  - label: "Category"
+    value: "Sliding Tracks"
+  - label: "Models"
+    value: "6 models"
+  - label: "FOB price (Yiwu, 2026)"
+    value: "$5.00-$12.00 per piece"
+  - label: "MOQ"
+    value: "500 meters per model"
+  - label: "Lead time"
+    value: "15-25 days production (20-30 days for custom finishes); 25-35 days sea freight Ningbo to Lagos, 30-40 days to Onne."
+  - label: "Terms"
+    value: "FOB Ningbo / CIF Lagos / CIF Onne; 30% T/T deposit, 70% before shipment; mixed containers accepted"
 ---
 
 ## Sliding Tracks Wholesale from China to Nigeria

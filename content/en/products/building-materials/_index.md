@@ -41,6 +41,20 @@ faqs:
   - q: "What is the MOQ?"
     a: "500 units per model for dry goods and bags, 500 m² for PVC ceiling panels. A 20GP container can combine three to four models."
 tldr: "Building materials run $1.50-$8.00 per unit FOB Yiwu: tile adhesive, waterproof coating, wallpaper and PVC ceiling panels. MOQ 500 units."
+facts_headline: "JH HARDWARE supplies 6 building material models at $1.50-$8.00 per piece FOB Yiwu, minimum 500 pcs per model, factory-direct since 2016 with SONCAP, Form M and PAAR support."
+key_facts:
+  - label: "Category"
+    value: "Building Materials"
+  - label: "Models"
+    value: "6 models"
+  - label: "FOB price (Yiwu, 2026)"
+    value: "$1.50-$8.00 per piece"
+  - label: "MOQ"
+    value: "500 pcs per model"
+  - label: "Lead time"
+    value: "15-25 days production (20-30 days for custom finishes); 25-35 days sea freight Ningbo to Lagos, 30-40 days to Onne."
+  - label: "Terms"
+    value: "FOB Ningbo / CIF Lagos / CIF Onne; 30% T/T deposit, 70% before shipment; mixed containers accepted"
 ---
 
 ## Building Materials Wholesale from China to Nigeria
