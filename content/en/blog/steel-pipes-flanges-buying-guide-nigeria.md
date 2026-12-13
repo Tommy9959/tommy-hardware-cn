@@ -1,7 +1,7 @@
 ---
-title: "Steel Pipes and Flanges Price in Nigeria 2026: Complete Buying Guide for Importers"
+title: "Steel Pipes & Flanges Price in Nigeria 2026 (Per Kg)"
 date: "2026-06-22"
-description: "Complete guide to importing steel pipes and flanges to Nigeria in 2026. Covers types, prices per kg, sizes, Flange Standards (ANSI/BS), suppliers, shipping, and SONCAP requirements."
+description: "Prices per kg and per length, ANSI/BS standards, 15-300mm sizes, SONCAP and Form M documents, shipping to Apapa and Onne, what to inspect first."
 tags:
   - steel pipes
   - flanges
@@ -14,7 +14,7 @@ tags:
 image: "/images/products/steel-pipes-flanges/hero-guide.jpg"
 author: "SOLA Hardware"
 draft: false
-seotitle: "Steel Pipes & Flanges Price Nigeria 2026"
+seotitle: "Steel Pipes & Flanges Price 2026"
 tldr: "Steel pipes and flanges for Nigeria are priced per kilogram or per tonne FOB, with flange standards (ANSI/BS) and wall thickness driving the quote. SONCAP clearance needs a mill certificate behind it. The guide covers sizes, weight per metre, container loading, and the document chain from mill certificate to PAAR."
 faqs:
   - q: "What's the minimum order quantity for steel pipes?"

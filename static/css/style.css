@@ -1532,3 +1532,23 @@ pre, .site-main pre code {
 .dc-checklist li{font-size:.92rem;color:#444;line-height:1.55}
 .dc-note{margin:.9rem 0 0;font-size:.85rem;color:#6b7280}
 @media (max-width:768px){.dc-btn{padding:.85rem .95rem}.dc-checklist{padding:.95rem 1rem}}
+
+/* ===== 报价横条（quote-bar）===== */
+.quote-bar { background:#1f2328; color:#fff; font-size:14px; }
+.quote-bar-inner { max-width:1200px; margin:0 auto; padding:9px 18px; display:flex;
+  align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap; }
+.quote-bar-text { color:#e6e3dd; line-height:1.35; }
+.quote-bar-text strong { color:#d4af37; font-weight:700; }
+.quote-bar-actions { display:flex; gap:8px; flex-wrap:wrap; }
+.quote-bar-btn { display:inline-block; padding:6px 14px; border-radius:999px; font-size:13px;
+  font-weight:600; text-decoration:none; white-space:nowrap; transition:opacity .15s;
+  background:#25d366; color:#fff; }
+.quote-bar-btn:hover { opacity:.88; color:#fff; }
+.quote-bar-btn.ghost { background:transparent; color:#d4af37; border:1px solid #d4af37; }
+.quote-bar-btn.ghost:hover { color:#fff; background:#d4af37; }
+@media (max-width:640px){
+  .quote-bar-inner { padding:8px 12px; gap:8px; }
+  .quote-bar-text { font-size:12.5px; flex:1 1 100%; }
+  .quote-bar-actions { flex:1 1 100%; }
+  .quote-bar-btn { flex:1; text-align:center; padding:7px 10px; }
+}

@@ -1,7 +1,7 @@
 ---
-title: "Door Hinge Price List Nigeria 2026: 6 Models, $0.35-$2.50"
-description: "Door hinge price in Nigeria 2026: galvanised butt $0.35-0.80/pc, SS304 $0.50-1.80, brass $1.00-2.50 FOB Yiwu. 6 models, 4x3 and 5x4 inch, MOQ 100 pcs, 15-25 days to Lagos."
-seotitle: "Door Hinge Price Nigeria 2026 (6 Models)"
+title: "Door Hinge Price List: $0.35-$2.50, 6 Models"
+description: "Galvanised $0.35-0.80, SS304 $0.50-1.80, brass $1.00-2.50/pc FOB Yiwu. 4x3 and 5x4 inch, MOQ 100 pcs, 25-35 days to Lagos or Onne."
+seotitle: "Door Hinge Price List 2026"
 products:
   - model: "HH-001"
     name: "Door Hinge HH-001"

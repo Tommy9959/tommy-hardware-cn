@@ -1,10 +1,10 @@
 ---
-title: "Which Door Hinge for Nigeria? SS304 vs Galvanised by Door Type"
+title: "Door Hinges: Types, Sizes & Prices for Nigerian Doors"
 date: 2026-05-22T21:55:00+08:00
-description: "Wood, metal or aluminium door — which hinge works in Nigeria? Butt vs concealed vs pivot, SS304 vs galvanised by city, plus the sizes that cover 90% of doors."
+description: "Butt, concealed, pivot and spring hinges by door type and city: which size covers 90% of Nigerian doors, SS304 vs galvanised, and what each costs."
 tags: ["door hinges", "Nigeria construction", "hardware guide", "butt hinges", "pivot hinges", "self-closing hinges"]
 author: "JH HARDWARE"
-seotitle: "Which Door Hinge? SS304 vs Galvanised, Nigeria"
+seotitle: "Door Hinges: Types, Sizes & Prices"
 tldr: "Door hinge prices in Nigeria start at $0.35/pc for galvanised butt hinges, $0.50 for SS304 and $0.60-1.50 for concealed hinges, FOB Yiwu; pivot hinges run $2.00-3.50. A standard door takes 3 hinges, so the hinge cost per door is roughly $1.05-2.40 galvanised or $1.50-3.60 SS304. MOQ is 100 pcs and production takes 15-25 days. In Lagos and Port Harcourt specify SS304 — zinc-plated steel rusts within months."
 faqs:
   - q: "How many hinges does a door need?"

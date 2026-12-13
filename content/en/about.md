@@ -1,8 +1,8 @@
 ---
-title: "JH Hardware - SOLA | Your Trusted Hardware Partner for Africa"
-description: "JH Hardware (SOLA brand) — your trusted hardware partner for Africa. China factory direct door locks, handles, hinges and sliding tracks since 2016. We supply hardware to Nigeria, Ghana, Kenya and across Africa."
+title: "JH Hardware (SOLA): Door Hardware Wholesale, Yiwu"
+description: "Factory-direct door hardware supplier in Yiwu, China, since 2016. Own brand SOLA: locks, hinges, handles, padlocks, fittings — 120 models to Nigeria."
 keywords: "JH HARDWARE, hardware manufacturer, door hardware, door locks, door handles, yiwu hardware, china hardware export, nigeria hardware, africa hardware, SOLA door locks, JH HARDWARE"
-seotitle: "About SOLA Door Hardware Brand & Factory"
+seotitle: "About JH Hardware & SOLA"
 lastmod: 2026-11-03
 ---
 
