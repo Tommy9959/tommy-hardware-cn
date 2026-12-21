@@ -20,7 +20,7 @@ os.environ.setdefault('HTTPS_PROXY', PROXY)
 os.environ.setdefault('http_proxy', PROXY)
 os.environ.setdefault('https_proxy', PROXY)
 
-TOKEN_FILE = os.path.expanduser('~/.openclaw/service-env/gsc-oauth-token.json')
+TOKEN_FILE = os.path.expanduser('~/.hermes/credentials/gsc-oauth-token.json')
 SCOPES = ['https://www.googleapis.com/auth/webmasters']
 API = 'https://searchconsole.googleapis.com/webmasters/v3'
 DEFAULT_SITE = 'sc-domain:jh-hardware.com'
@@ -30,9 +30,16 @@ def log(msg):
     print(f"[{datetime.now().strftime('%H:%M:%S')}] {msg}", file=sys.stderr)
 
 
+SA_FILE = os.path.expanduser('~/.hermes/credentials/gsc-credentials.json')
+
+
 def session():
-    from google.oauth2.credentials import Credentials
     from google.auth.transport.requests import AuthorizedSession
+    if os.path.exists(SA_FILE):
+        from google.oauth2 import service_account
+        creds = service_account.Credentials.from_service_account_file(SA_FILE, scopes=SCOPES)
+        return AuthorizedSession(creds)
+    from google.oauth2.credentials import Credentials
     if not os.path.exists(TOKEN_FILE):
         log(f"❌ 找不到 token: {TOKEN_FILE}")
         sys.exit(2)

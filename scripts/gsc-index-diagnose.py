@@ -25,7 +25,7 @@ if os.path.exists(gsc_env):
     load_dotenv(gsc_env)
 
 SITE_URL = "sc-domain:jh-hardware.com"
-TOKEN_FILE = os.path.expanduser("~/.openclaw/service-env/gsc-oauth-token.json")
+TOKEN_FILE = os.path.expanduser("~/.hermes/credentials/gsc-oauth-token.json")
 
 SCOPES = ['https://www.googleapis.com/auth/webmasters']
 
@@ -48,6 +48,12 @@ def get_service():
     from google.auth.transport.requests import Request
     from googleapiclient.discovery import build
     from google_auth_oauthlib.flow import InstalledAppFlow
+
+    SA_FILE = os.path.expanduser("~/.hermes/credentials/gsc-credentials.json")
+    if os.path.exists(SA_FILE):
+        from google.oauth2 import service_account
+        print("✅ 使用服务账号凭据")
+        return build('searchconsole', 'v1', credentials=service_account.Credentials.from_service_account_file(SA_FILE, scopes=SCOPES), cache_discovery=False)
 
     creds = None
     if os.path.exists(TOKEN_FILE):

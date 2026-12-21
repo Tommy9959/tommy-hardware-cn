@@ -11,7 +11,7 @@ export HTTP_PROXY="$PROXY" HTTPS_PROXY="$PROXY" http_proxy="$PROXY" https_proxy=
 export ALL_PROXY="socks5://127.0.0.1:7890"
 
 SCRIPT_DIR="$(cd "$(dirname "$0")" && pwd)"
-LOG_DIR="/Users/zhuxiaolei/.openclaw/workspace/logs"
+LOG_DIR="/Users/zhuxiaolei/.hermes/logs"
 TIMESTAMP=$(date "+%Y-%m-%d %H:%M:%S")
 REPORT_FILE="$LOG_DIR/gsc-index-check-$(date +%Y%m%d).md"
 LOG_FILE="$LOG_DIR/gsc-index-cron.log"

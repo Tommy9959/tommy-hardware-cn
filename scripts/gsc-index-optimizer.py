@@ -17,7 +17,7 @@ from google.oauth2.credentials import Credentials
 from googleapiclient.discovery import build
 
 SITE_URL = "sc-domain:jh-hardware.com"
-TOKEN_FILE = os.path.expanduser("~/.openclaw/service-env/gsc-oauth-token.json")
+TOKEN_FILE = os.path.expanduser("~/.hermes/credentials/gsc-oauth-token.json")
 
 # 三大语言的 sitemap
 SITEMAPS = [
@@ -31,6 +31,15 @@ def log(msg):
     print(f"[{datetime.now().strftime('%H:%M:%S')}] {msg}")
 
 def get_service():
+    SA_FILE = os.path.expanduser("~/.hermes/credentials/gsc-credentials.json")
+    if os.path.exists(SA_FILE):
+        from google.oauth2 import service_account
+        from googleapiclient.discovery import build
+        creds = service_account.Credentials.from_service_account_file(SA_FILE, scopes=[
+            'https://www.googleapis.com/auth/webmasters'
+        ])
+        return build('searchconsole', 'v1', credentials=creds, cache_discovery=False)
+
     creds = None
     if os.path.exists(TOKEN_FILE):
         with open(TOKEN_FILE) as f:
@@ -172,7 +181,7 @@ def main():
     
     # 4. 保存状态到 tracker
     tracker_file = os.path.expanduser(
-        "~/.openclaw/workspace/proactivity/seo-weekly-tracker.json"
+        "~/.hermes/state/seo-weekly-tracker.json"
     )
     
     tracker_data = {

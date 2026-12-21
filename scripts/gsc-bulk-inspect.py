@@ -21,20 +21,24 @@ os.environ.setdefault('ALL_PROXY', 'socks5://127.0.0.1:7890')
 load_dotenv(os.path.expanduser('~/.gsc.env'))
 
 SITE_URL = 'sc-domain:jh-hardware.com'
-TOKEN_FILE = os.path.expanduser('~/.openclaw/service-env/gsc-oauth-token.json')
+TOKEN_FILE = os.path.expanduser('~/.hermes/credentials/gsc-oauth-token.json')
 SCOPES = ['https://www.googleapis.com/auth/webmasters']
-OUTPUT = os.path.expanduser('~/.openclaw/workspace/logs/gsc-inspect-results.json')
+OUTPUT = os.path.expanduser('~/.hermes/state/gsc-inspect-results.json')
 
-with open(TOKEN_FILE) as f:
-    data = json.load(f)
-if 'client_id' not in data:
-    data['client_id'] = os.environ.get('GSC_INSTALLED_CLIENT_ID', '')
-    data['client_secret'] = os.environ.get('GSC_INSTALLED_CLIENT_SECRET', '')
-    data['token_uri'] = 'https://oauth2.googleapis.com/token'
-
-creds = Credentials.from_authorized_user_info(data, SCOPES)
-if creds.expired and creds.refresh_token:
-    creds.refresh(Request())
+SA_FILE = os.path.expanduser('~/.hermes/credentials/gsc-credentials.json')
+if os.path.exists(SA_FILE):
+    from google.oauth2 import service_account
+    creds = service_account.Credentials.from_service_account_file(SA_FILE, scopes=SCOPES)
+else:
+    with open(TOKEN_FILE) as f:
+        data = json.load(f)
+    if 'client_id' not in data:
+        data['client_id'] = os.environ.get('GSC_INSTALLED_CLIENT_ID', '')
+        data['client_secret'] = os.environ.get('GSC_INSTALLED_CLIENT_SECRET', '')
+        data['token_uri'] = 'https://oauth2.googleapis.com/token'
+    creds = Credentials.from_authorized_user_info(data, SCOPES)
+    if creds.expired and creds.refresh_token:
+        creds.refresh(Request())
 
 service = build('searchconsole', 'v1', credentials=creds)
 

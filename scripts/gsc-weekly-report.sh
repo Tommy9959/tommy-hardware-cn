@@ -9,7 +9,7 @@ WEBSITE="https://jh-hardware.com"
 SCRIPT_DIR="$(cd "$(dirname "$0")" && pwd)"
 SITE_DIR="$(dirname "$SCRIPT_DIR")"
 REPORT_DIR="$SITE_DIR/docs"
-LOG_DIR="/Users/zhuxiaolei/.openclaw/workspace/logs"
+LOG_DIR="/Users/zhuxiaolei/.hermes/logs"
 
 # 代理配置（统一走 clash mixed-port）
 PROXY="http://127.0.0.1:7890"
@@ -128,7 +128,20 @@ check_schema() {
 
 # 检查 GSC 凭据
 check_gsc_credentials() {
-    local token="$HOME/.openclaw/service-env/gsc-oauth-token.json"
+    local token="$HOME/.hermes/credentials/gsc-oauth-token.json"
+    local sa="$HOME/.hermes/credentials/gsc-credentials.json"
+    if [ -f "$sa" ]; then
+        echo "| GSC API 凭据 | ✅ | 服务账号 gsc-credentials.json |"
+        rm -f /tmp/gsc-weekly-data.json /tmp/gsc-weekly-err.log
+        "$PYTHON" "$SCRIPT_DIR/gsc_fetch.py" --raw --days 7 > /tmp/gsc-weekly-data.json 2>/tmp/gsc-weekly-err.log
+        if grep -q "total_impressions" /tmp/gsc-weekly-data.json 2>/dev/null; then
+            echo "| GSC 数据拉取 | ✅ | 成功 |"
+        else
+            echo "| GSC 数据拉取 | ❌ | 服务账号取数失败，见 /tmp/gsc-weekly-err.log |"
+            notify "⚠️ GSC 周报数据拉取失败（$TIMESTAMP）"
+        fi
+        return
+    fi
     if [ ! -f "$token" ]; then
         echo "| GSC API 凭据 | ⏸️ | 未配置（运行 scripts/gsc-api-setup.py 授权） |"
         return

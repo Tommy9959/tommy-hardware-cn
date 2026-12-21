@@ -20,7 +20,7 @@ if os.path.exists(gsc_env):
     load_dotenv(gsc_env)
 
 SITE_URL = "sc-domain:jh-hardware.com"
-TOKEN_FILE = os.path.expanduser("~/.openclaw/service-env/gsc-oauth-token.json")
+TOKEN_FILE = os.path.expanduser("~/.hermes/credentials/gsc-oauth-token.json")
 
 CLIENT_CONFIG = {
     "installed": {
