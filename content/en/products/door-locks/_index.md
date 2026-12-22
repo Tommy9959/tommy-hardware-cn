@@ -92,6 +92,22 @@ Every lock we supply is an **iron plate mortise lock with an aluminium handle** 
 
 MOQ is **1000 sets per model** (20 sets per carton), and cartons hold **20-24 pcs** at **19.8-26.1 kg**. A first order usually mixes 5-10 models rather than filling a container with one design.
 
+### Panel x handle — how the 57 models are built
+
+Every lock is two numbers: the **panel** (the body and face plate) and the **handle**. `755-113` means the 755 panel with the 113 handle. Seven panels cover 46 of the 57 models — choose the panel first, then the handle:
+
+| Panel | Handles | Models | FOB price |
+|---|---|---|---|
+| [755](/products/door-locks/755/) | 113, 115, 151, 231, 325 | 5 | $2.50-$5.00 |
+| [955](/products/door-locks/955/) | 43, 113, 118, 126, 151, 231, 325, 330, 352 | 9 | $3.00-$5.00 |
+| [905](/products/door-locks/905/) | 43, 113, 118, 126, 151, 231, 352 | 7 | $3.00-$5.00 |
+| [9129](/products/door-locks/9129/) | 43, 113, 118, 126, 151, 231, 352 | 7 | $3.00-$5.00 |
+| [705](/products/door-locks/705/) | 43, 113, 118, 126, 151, 231, 352 | 7 | $2.50-$5.00 |
+| [7129](/products/door-locks/7129/) | 43, 107, 113, 118, 126, 151, 231, 352 | 8 | $2.50-$5.00 |
+| [7340](/products/door-locks/7340/) | 231, 364, 375 | 3 | $2.50-$5.00 |
+
+The panel pages list every handle with its packing and carton weight; the single-model pages carry the full spec sheet.
+
 ## Door lock types in Nigeria — and which one we supply
 
 Three types of lock get sold in Nigerian building-material markets, and buyers mix them up more often than they should:

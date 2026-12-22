@@ -2,7 +2,7 @@
 {{- $lang := .Site.Language.Lang -}}
 {{- $zh := eq $lang "zh" -}}
 {{- $cats := where .Site.Sections "Section" "products" -}}
-{{- $products := where .Site.RegularPages "Section" "products" -}}
+{{- $products := where (where .Site.RegularPages "Section" "products") "Params.series_page" "!=" true -}}
 <article class="page-content price-index">
   <div class="container">
     <h1>{{ .Title }}</h1>
@@ -15,7 +15,7 @@
 
     {{- range (index $cats 0).Sections }}
     {{- $cat := . -}}
-    {{- $pages := where $cat.RegularPages "Section" "products" -}}
+    {{- $pages := where (where $cat.RegularPages "Section" "products") "Params.series_page" "!=" true -}}
     {{- if $pages }}
     <section class="pi-cat">
       <h2><a href="{{ $cat.RelPermalink }}">{{ $cat.Title }}</a>
@@ -59,7 +59,7 @@
   "name": {{ .Title | jsonify | safeJS }},
   "numberOfItems": {{ len $products }},
   "itemListElement": [
-    {{- $i := 0 }}{{- range (index $cats 0).Sections }}{{- range .RegularPages }}{{- $i = add $i 1 }}
+    {{- $i := 0 }}{{- range (index $cats 0).Sections }}{{- range (where .RegularPages "Params.series_page" "!=" true) }}{{- $i = add $i 1 }}
     {"@type":"ListItem","position":{{ $i }},"name":{{ .Params.product_name | default .Title | jsonify | safeJS }},"url":"{{ .Permalink }}"}
     {{- if lt $i (len $products) }},{{ end }}{{- end }}{{- end }}
   ]
