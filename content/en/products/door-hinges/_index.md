@@ -1,7 +1,7 @@
 ---
 title: "Door Hinge Price List: $0.35-$2.50, 6 Models"
 description: "Galvanised $0.35-0.80, SS304 $0.50-1.80, brass $1.00-2.50/pc FOB Yiwu. 4x3 and 5x4 inch, MOQ 100 pcs, 25-35 days to Lagos or Onne."
-seotitle: "Door Hinge Price List 2026"
+seotitle: "Door Hinge Price: $0.35-$2.50, 6 Models"
 products:
   - model: "HH-001"
     name: "Door Hinge HH-001"

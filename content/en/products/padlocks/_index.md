@@ -3,7 +3,7 @@ title: "Padlock Price 2026: $0.42-$2.71, 8 Models, 30-100mm"
 description: "Waterproof $0.94-2.28, chrome $0.42-0.75, brass-cylinder $1.20-2.71 FOB Yiwu. MOQ 50 pcs, free samples, SONCAP ready, 25-35 days to Lagos."
 keywords: "padlock price in Nigeria, padlocks wholesale, waterproof padlock, brass padlock, heavy duty padlock, laminated padlock, padlock factory China, padlock supplier SOLA, keyed alike padlock, bulk padlock"
 canonical: "https://jh-hardware.com/products/padlocks/"
-seotitle: "Padlock Price: $0.42-$2.71, 8 Models"
+seotitle: "Padlock Price in Nigeria: $0.42-$2.71 Wholesale"
 faqs:
   - question: "How much is a padlock in Nigeria wholesale?"
     answer: "Factory-direct padlock prices run from $0.42/pc for a 30mm chrome square iron padlock to $2.71/pc for a 94mm heavy-duty iron padlock, FOB Yiwu. Waterproof plastic-cover models are $0.94-$2.28 depending on size."
